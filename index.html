@@ -1,0 +1,1026 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sithmi ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f28eae;
+  --deep: #c94f80;
+  --rose: #f8c5d7;
+  --pale: #fff0f5;
+  --lavender: #e9ddff;
+  --cream: #fffaf6;
+  --ink: #70485d;
+  --muted: #a98296;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 10%, #ffe0eb 0, transparent 32%),
+    radial-gradient(circle at 90% 20%, #eee3ff 0, transparent 30%),
+    linear-gradient(145deg, #fff6f8, #fff0f5 50%, #f8f0ff);
+  overflow-x: hidden;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.decor {
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .55;
+  animation: float 7s ease-in-out infinite;
+}
+
+.decor.one {
+  top: 12%;
+  left: 5%;
+  font-size: 28px;
+}
+
+.decor.two {
+  top: 25%;
+  right: 6%;
+  font-size: 24px;
+  animation-delay: 1s;
+}
+
+.decor.three {
+  bottom: 12%;
+  left: 8%;
+  font-size: 22px;
+  animation-delay: 2s;
+}
+
+.decor.four {
+  bottom: 20%;
+  right: 7%;
+  font-size: 30px;
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-18px) rotate(8deg); }
+}
+
+.page {
+  width: min(92%, 680px);
+  margin: 35px auto;
+}
+
+.topline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: var(--deep);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 17px;
+}
+
+.card {
+  background: rgba(255,255,255,.78);
+  border: 1px solid rgba(255,255,255,.95);
+  border-radius: 30px;
+  padding: 30px 25px;
+  box-shadow: 0 18px 55px rgba(173,103,139,.13);
+  backdrop-filter: blur(14px);
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: #ffe2ed;
+  top: -95px;
+  right: -65px;
+  opacity: .65;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: #eee3ff;
+  bottom: -75px;
+  left: -45px;
+  opacity: .7;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.ribbon {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: #fff0f5;
+  color: var(--deep);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-art {
+  font-size: 76px;
+  margin: 20px 0 8px;
+  filter: drop-shadow(0 9px 12px rgba(215,111,151,.18));
+  animation: bob 3s ease-in-out infinite;
+}
+
+@keyframes bob {
+  0%,100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-10px) rotate(3deg); }
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+h1 {
+  font-size: clamp(31px, 7vw, 47px);
+  line-height: 1.15;
+  margin: 12px 0;
+  color: #c94f80;
+}
+
+h2 {
+  color: #c94f80;
+  font-size: 27px;
+  margin: 8px 0 12px;
+}
+
+h3 {
+  color: #bd6288;
+}
+
+p {
+  line-height: 1.75;
+}
+
+.hero p {
+  max-width: 430px;
+  margin: 12px auto 22px;
+  color: var(--muted);
+}
+
+.primary {
+  border: 0;
+  border-radius: 30px;
+  padding: 14px 25px;
+  color: white;
+  font-weight: 700;
+  background: linear-gradient(110deg, #f28eae, #d66da5);
+  box-shadow: 0 8px 20px rgba(218,104,153,.25);
+  transition: .25s;
+}
+
+.primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(218,104,153,.3);
+}
+
+.secondary {
+  border: 1px solid #f2c3d5;
+  border-radius: 30px;
+  padding: 12px 20px;
+  background: #fff7fa;
+  color: #bd6288;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.secondary:hover {
+  background: #ffeaf2;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.game-head {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.game-head h2 {
+  margin-bottom: 5px;
+}
+
+.game-head p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 0;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  margin: 20px 2px 8px;
+}
+
+.progress-track {
+  height: 10px;
+  border-radius: 20px;
+  background: #f7e3ed;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #f6a4bf, #c98ce8);
+  transition: width .5s ease;
+}
+
+.mission {
+  display: none;
+  text-align: center;
+  animation: enter .4s ease;
+}
+
+.mission.active {
+  display: block;
+}
+
+@keyframes enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.mission-number {
+  display: inline-block;
+  padding: 7px 13px;
+  background: #fff0f5;
+  color: #c94f80;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.mission-icon {
+  font-size: 55px;
+  margin: 20px 0 10px;
+  animation: bob 3s ease-in-out infinite;
+}
+
+.mission h2 {
+  margin-top: 7px;
+}
+
+.mission-desc {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.puzzle {
+  margin: 22px 0;
+  padding: 22px 15px;
+  border-radius: 22px;
+  background: linear-gradient(140deg, #fff0f5, #f6efff);
+  border: 1px solid #f8dce8;
+}
+
+.puzzle-word {
+  font-size: clamp(25px, 7vw, 38px);
+  font-weight: 700;
+  letter-spacing: 9px;
+  color: #c94f80;
+  padding: 10px 0;
+}
+
+.puzzle p {
+  margin: 5px 0;
+}
+
+.hint {
+  text-align: left;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 17px;
+  background: #fff8fb;
+  border: 1px dashed #efb3cb;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.hint strong {
+  color: #c94f80;
+}
+
+.answer-input {
+  width: 100%;
+  max-width: 390px;
+  border: 1.5px solid #f0c2d5;
+  border-radius: 15px;
+  background: #fffafd;
+  padding: 15px;
+  text-align: center;
+  outline: none;
+  color: var(--ink);
+  font-size: 16px;
+  transition: .2s;
+}
+
+.answer-input:focus {
+  border-color: #dc80a8;
+  box-shadow: 0 0 0 4px #fce5ef;
+}
+
+.feedback {
+  min-height: 27px;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 12px 0 0;
+  color: #c94f80;
+}
+
+.success {
+  color: #8b68ae;
+}
+
+.mission-actions {
+  margin-top: 12px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.nav button {
+  flex: 1;
+}
+
+.nav button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.footer-note {
+  text-align: center;
+  color: #b48ba0;
+  font-size: 12px;
+  margin: 22px 0 0;
+}
+
+/* Word search */
+.word-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 9px;
+  max-width: 280px;
+  margin: 22px auto;
+}
+
+.word-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  background: linear-gradient(145deg, #fff, #ffe8f1);
+  border: 1px solid #f3c4d7;
+  border-radius: 12px;
+  color: #c94f80;
+  font-size: 21px;
+  font-weight: 700;
+  box-shadow: 0 3px 8px rgba(200,100,140,.08);
+}
+
+/* Final screen */
+
+.final-card {
+  text-align: center;
+  padding: 35px 24px;
+}
+
+.final-cake {
+  font-size: 86px;
+  animation: bob 2.5s infinite ease-in-out;
+  margin: 12px;
+}
+
+.final-card h1 {
+  font-size: 38px;
+}
+
+.final-card p {
+  color: var(--muted);
+}
+
+.sparkle-line {
+  color: #dc83ac;
+  letter-spacing: 9px;
+  font-size: 19px;
+  margin: 17px 0;
+}
+
+.envelope-area {
+  margin: 25px auto;
+  padding: 24px 15px;
+  background: linear-gradient(140deg, #fff0f6, #f4edff);
+  border-radius: 22px;
+}
+
+.envelope {
+  display: inline-block;
+  font-size: 85px;
+  cursor: pointer;
+  transition: .3s;
+  filter: drop-shadow(0 8px 9px rgba(190,110,150,.18));
+}
+
+.envelope:hover {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+.tap-note {
+  color: #bd6288;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.letter {
+  display: none;
+  text-align: left;
+  background: #fffaf7;
+  border: 1px solid #f3c9d8;
+  border-radius: 19px;
+  padding: 22px;
+  margin-top: 20px;
+  box-shadow: 0 8px 25px rgba(180,100,130,.09);
+  animation: enter .5s ease;
+}
+
+.letter.open {
+  display: block;
+}
+
+.letter p {
+  color: #79546a;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.letter .sign {
+  color: #c94f80;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+}
+
+.last-line {
+  font-family: 'Playfair Display', serif;
+  color: #c94f80 !important;
+  font-size: 22px !important;
+}
+
+.credits {
+  margin-top: 25px;
+  color: #bd8da4;
+  font-size: 12px;
+}
+
+@media(max-width: 480px) {
+  .page {
+    margin: 18px auto;
+  }
+
+  .card {
+    padding: 24px 17px;
+    border-radius: 25px;
+  }
+
+  .hero {
+    padding: 32px 17px;
+  }
+
+  .mission-icon {
+    font-size: 48px;
+  }
+
+  .puzzle {
+    padding: 18px 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="decor one">♡</div>
+<div class="decor two">✧</div>
+<div class="decor three">🌸</div>
+<div class="decor four">♡</div>
+
+<main class="page">
+
+  <div class="topline">✧ A little surprise for you ✧</div>
+
+  <!-- WELCOME -->
+  <section class="card hero" id="welcome">
+    <div class="hero-content">
+      <div class="ribbon">A SPECIAL DAY ♡</div>
+      <div class="hero-art">🎀</div>
+
+      <h1>Happy Birthday,<br>Pretty Princess!</h1>
+
+      <p>
+        Today is all about you, Sithmi. ♡
+        I made a little adventure filled with tiny puzzles
+        and one special surprise at the end.
+      </p>
+
+      <button class="primary" onclick="startGame()">
+        Start Your Adventure ♡
+      </button>
+
+      <p class="footer-note">Made with a little extra love ✧</p>
+    </div>
+  </section>
+
+  <!-- GAME -->
+  <section class="card hidden" id="game">
+
+    <div class="game-head">
+      <div class="ribbon">THE BIRTHDAY QUEST ✧</div>
+      <h2>Let's find your surprise!</h2>
+      <p>Five little missions. One special ending. 💗</p>
+    </div>
+
+    <div class="progress-info">
+      <span id="progressLabel">0 of 5 missions completed</span>
+      <span id="progressPercent">0%</span>
+    </div>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- MISSION 1 -->
+    <section class="mission active" id="mission1">
+      <div class="mission-icon">🧩</div>
+      <span class="mission-number">MISSION 01 · THE WORD GAME</span>
+      <h2>A Little Word Mystery</h2>
+      <p class="mission-desc">Can you discover the hidden word?</p>
+
+      <div class="puzzle">
+        <div class="puzzle-word">E M I L S</div>
+        <p>Rearrange these letters to find something beautiful.</p>
+      </div>
+
+      <div class="hint">
+        <strong>Little hint ♡</strong><br>
+        It's something that makes your face light up
+        and makes everyone around you happy.
+      </div>
+
+      <input class="answer-input" id="answer1"
+        placeholder="Type your answer..." autocomplete="off">
+
+      <div class="mission-actions">
+        <button class="primary" onclick="checkAnswer(1)">Check Answer ♡</button>
+      </div>
+
+      <div class="feedback" id="feedback1"></div>
+    </section>
+
+    <!-- MISSION 2 -->
+    <section class="mission" id="mission2">
+      <div class="mission-icon">⭐</div>
+      <span class="mission-number">MISSION 02 · THE RIDDLE</span>
+      <h2>Wish Upon a Star</h2>
+      <p class="mission-desc">A tiny riddle is waiting for you.</p>
+
+      <div class="puzzle">
+        <div class="puzzle-word">✦ ✧ ✦</div>
+        <p>
+          I sparkle in the night sky.<br>
+          I am far away, yet I shine so bright.<br>
+          People make wishes when they see me.
+        </p>
+        <div class="puzzle-word">What am I?</div>
+      </div>
+
+      <div class="hint">
+        <strong>Little hint ♡</strong><br>
+        Look up at the night sky!
+      </div>
+
+      <input class="answer-input" id="answer2"
+        placeholder="Type your answer..." autocomplete="off">
+
+      <div class="mission-actions">
+        <button class="primary" onclick="checkAnswer(2)">Check Answer ♡</button>
+      </div>
+
+      <div class="feedback" id="feedback2"></div>
+    </section>
+
+    <!-- MISSION 3 -->
+    <section class="mission" id="mission3">
+      <div class="mission-icon">🌈</div>
+      <span class="mission-number">MISSION 03 · EMOJI MYSTERY</span>
+      <h2>Chase the Colours</h2>
+      <p class="mission-desc">What do these emojis make you think of?</p>
+
+      <div class="puzzle">
+        <div class="puzzle-word">🌧️ + ☀️</div>
+        <p>
+          When the rain meets the sunshine,
+          something colourful appears in the sky.
+        </p>
+        <div class="puzzle-word">🌈 ?</div>
+      </div>
+
+      <div class="hint">
+        <strong>Little hint ♡</strong><br>
+        It has seven beautiful colours!
+      </div>
+
+      <input class="answer-input" id="answer3"
+        placeholder="Type your answer..." autocomplete="off">
+
+      <div class="mission-actions">
+        <button class="primary" onclick="checkAnswer(3)">Check Answer ♡</button>
+      </div>
+
+      <div class="feedback" id="feedback3"></div>
+    </section>
+
+    <!-- MISSION 4 -->
+    <section class="mission" id="mission4">
+      <div class="mission-icon">🦋</div>
+      <span class="mission-number">MISSION 04 · A PERSONAL QUESTION</span>
+      <h2>Something I Notice ♡</h2>
+      <p class="mission-desc">
+        This one is a little more personal.
+      </p>
+
+      <div class="puzzle">
+        <div class="puzzle-word">♡ YOU ♡</div>
+        <p>
+          What's that one little feature about yourself
+          that you sometimes feel insecure about,
+          but I find lovely?
+        </p>
+      </div>
+
+      <div class="hint">
+        <strong>Your special hint 💌</strong><br>
+        Think about your biggest insecurity.
+        It's something on your face that you might
+        feel unsure about sometimes.
+        But I hope you know that you don't need
+        to feel insecure about it. ♡
+      </div>
+
+      <input class="answer-input" id="answer4"
+        placeholder="Type your answer..." autocomplete="off">
+
+      <div class="mission-actions">
+        <button class="primary" onclick="checkAnswer(4)">Check Answer ♡</button>
+      </div>
+
+      <div class="feedback" id="feedback4"></div>
+    </section>
+
+    <!-- MISSION 5: WORD SEARCH -->
+    <section class="mission" id="mission5">
+      <div class="mission-icon">💗</div>
+      <span class="mission-number">MISSION 05 · THE FINAL WORD SEARCH</span>
+      <h2>Find the Hidden Word!</h2>
+      <p class="mission-desc">
+        One last little challenge before your surprise!
+      </p>
+
+      <div class="puzzle">
+        <p>Find the hidden 4-letter word in this word search!</p>
+
+        <div class="word-grid">
+          <span class="word-cell">H</span>
+          <span class="word-cell">L</span>
+          <span class="word-cell">A</span>
+          <span class="word-cell">P</span>
+          <span class="word-cell">Y</span>
+
+          <span class="word-cell">S</span>
+          <span class="word-cell">O</span>
+          <span class="word-cell">V</span>
+          <span class="word-cell">E</span>
+          <span class="word-cell">R</span>
+
+          <span class="word-cell">C</span>
+          <span class="word-cell">A</span>
+          <span class="word-cell">T</span>
+          <span class="word-cell">M</span>
+          <span class="word-cell">I</span>
+
+          <span class="word-cell">B</span>
+          <span class="word-cell">U</span>
+          <span class="word-cell">N</span>
+          <span class="word-cell">D</span>
+          <span class="word-cell">S</span>
+
+          <span class="word-cell">K</span>
+          <span class="word-cell">E</span>
+          <span class="word-cell">Y</span>
+          <span class="word-cell">F</span>
+          <span class="word-cell">G</span>
+        </div>
+
+        <p class="small">
+          Look carefully! The word is hidden horizontally. ♡
+        </p>
+      </div>
+
+      <div class="hint">
+        <strong>Little hint ♡</strong><br>
+        It's a beautiful four-letter feeling that comes from the heart.
+      </div>
+
+      <input class="answer-input" id="answer5"
+        placeholder="Type the hidden word..." autocomplete="off">
+
+      <div class="mission-actions">
+        <button class="primary" onclick="checkAnswer(5)">
+          Unlock My Surprise ♡
+        </button>
+      </div>
+
+      <div class="feedback" id="feedback5"></div>
+    </section>
+
+    <div class="nav">
+      <button class="secondary" id="prevBtn"
+        onclick="previousMission()" disabled>
+        ← Back
+      </button>
+
+      <button class="primary" id="nextBtn"
+        onclick="nextMission()" disabled>
+        Continue →
+      </button>
+    </div>
+
+    <div class="footer-note">You're doing amazing, birthday girl! ♡</div>
+  </section>
+
+  <!-- FINAL SURPRISE -->
+  <section class="card final-card hidden" id="final">
+
+    <div class="ribbon">YOU UNLOCKED EVERYTHING ♡</div>
+
+    <div class="final-cake">🎂</div>
+
+    <h1>Surprise, Sithmi!</h1>
+
+    <p>
+      You completed all five missions!
+      And now there's one last little thing waiting for you.
+    </p>
+
+    <div class="sparkle-line">✧ ♡ ✧ ♡ ✧</div>
+
+    <div class="envelope-area">
+      <h2>A Letter For You</h2>
+      <p>Someone has something to tell you...</p>
+
+      <div class="envelope" id="envelope"
+        onclick="openLetter()" role="button"
+        tabindex="0" aria-label="Open your letter">
+        💌
+      </div>
+
+      <div class="tap-note" id="tapNote">Tap the envelope to open ♡</div>
+    </div>
+
+    <article class="letter" id="letter">
+      <p><strong>Hii, pretty princess! ❤️</strong></p>
+
+      <p>
+        Cheers to your 16th birthday! I wish you endless happiness
+        and good health. Honestly, I'm so happy that I got to meet
+        someone like you.
+      </p>
+
+      <p>
+        Since October 1, 2025, you've trusted me and stayed by my side.
+        I hope you'll continue to stay with me in the years ahead.
+        I want to marry you. You're my forever. ❤️
+      </p>
+
+      <p>
+        There might have been some misunderstandings between us,
+        and if I've ever done anything that hurt you,
+        I'm truly sorry.
+      </p>
+
+      <p>
+        Do your best in your exams. I'll always be here for you,
+        no matter what. I promise.
+      </p>
+
+      <p>Love you loads, my sweetheart. ❤️</p>
+
+      <p>See you soon!</p>
+
+      <p class="sign">Dimuth ❤️</p>
+    </article>
+
+    <div class="sparkle-line">♡ ✧ ♡ ✧ ♡</div>
+
+    <p class="last-line">Happy Birthday, Pretty Princess!</p>
+
+    <div class="credits">
+      A little birthday world made just for you. 🎀
+    </div>
+
+  </section>
+
+</main>
+
+<script>
+const answers = {
+  1: ["SMILE"],
+  2: ["STAR"],
+  3: ["RAINBOW"],
+  4: ["NOSE"],
+  5: ["LOVE"]
+};
+
+let current = 1;
+let completed = [false, false, false, false, false];
+
+function startGame() {
+  document.getElementById("welcome").classList.add("hidden");
+  document.getElementById("game").classList.remove("hidden");
+  showMission();
+}
+
+function normalize(value) {
+  return value.trim().toUpperCase().replace(/\s+/g, "");
+}
+
+function checkAnswer(number) {
+  const input = document.getElementById("answer" + number);
+  const feedback = document.getElementById("feedback" + number);
+  const answer = normalize(input.value);
+
+  if (answers[number].includes(answer)) {
+    completed[number - 1] = true;
+
+    feedback.textContent = "Correct! You did it, princess! ♡";
+    feedback.classList.add("success");
+
+    input.disabled = true;
+
+    updateProgress();
+    updateNavigation();
+
+  } else {
+    feedback.textContent = "Not quite! Give it another try. 💗";
+    feedback.classList.remove("success");
+  }
+}
+
+function updateProgress() {
+  const count = completed.filter(Boolean).length;
+  const percent = count * 20;
+
+  document.getElementById("progressFill").style.width = percent + "%";
+  document.getElementById("progressLabel").textContent =
+    count + " of 5 missions completed";
+  document.getElementById("progressPercent").textContent =
+    percent + "%";
+}
+
+function updateNavigation() {
+  document.getElementById("prevBtn").disabled = current === 1;
+
+  document.getElementById("nextBtn").disabled =
+    !completed[current - 1];
+
+  document.getElementById("nextBtn").textContent =
+    current === 5 ? "Reveal Surprise ♡" : "Continue →";
+}
+
+function showMission() {
+  for (let i = 1; i <= 5; i++) {
+    document.getElementById("mission" + i)
+      .classList.toggle("active", i === current);
+  }
+
+  updateNavigation();
+}
+
+function nextMission() {
+  if (!completed[current - 1]) return;
+
+  if (current === 5) {
+    document.getElementById("game").classList.add("hidden");
+    document.getElementById("final").classList.remove("hidden");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    return;
+  }
+
+  current++;
+  showMission();
+}
+
+function previousMission() {
+  if (current <= 1) return;
+
+  current--;
+  showMission();
+}
+
+function openLetter() {
+  const letter = document.getElementById("letter");
+  const note = document.getElementById("tapNote");
+  const envelope = document.getElementById("envelope");
+
+  letter.classList.toggle("open");
+
+  if (letter.classList.contains("open")) {
+    note.textContent = "A little message from me to you ♡";
+    envelope.textContent = "💖";
+
+    setTimeout(() => {
+      letter.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+      });
+    }, 100);
+
+  } else {
+    note.textContent = "Tap the envelope to open ♡";
+    envelope.textContent = "💌";
+  }
+}
+
+document.getElementById("envelope").addEventListener("keydown", function(e) {
+  if (e.key === "Enter" || e.key === " ") {
+    e.preventDefault();
+    openLetter();
+  }
+});
+
+document.querySelectorAll(".answer-input").forEach((input, index) => {
+  input.addEventListener("keydown", function(e) {
+    if (e.key === "Enter") {
+      checkAnswer(index + 1);
+    }
+  });
+});
+</script>
+
+</body>
+</html>
